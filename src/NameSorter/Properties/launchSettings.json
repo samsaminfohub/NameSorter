@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "NameSorter (sample list)": {
+      "commandName": "Project",
+      "workingDirectory": "../../",
+      "commandLineArgs": "unsorted-names-list.txt"
+    }
+  }
+}
